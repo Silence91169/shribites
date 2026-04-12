@@ -1,0 +1,118 @@
+# 🍡 Shri Bites — Premium Ladoo Brand Website
+
+> *Kashi Ki Mithaas, Ab Har Ghar Mein*
+
+A highly animated, premium single-page website for Shri Bites —
+a handcrafted dry fruit ladoo brand rooted in Varanasi.
+
+## ✨ Features
+- Full-screen loader with radial gradient curtain wipe + logo
+- GSAP-powered hero animation
+- Floating golden ladoo orbs with mouse parallax
+- Varanasi story section with parallax temple background
+- Magnetic product card tilt on hover
+- Infinite scrolling marquee strip
+- GSAP count-up stats on scroll
+- WhatsApp CTA with pre-filled order message
+- Custom golden dot cursor with lag follower
+- Fully mobile responsive
+
+## 🏗️ Architecture
+
+```mermaid
+graph TD
+    A[index.html] --> B[main.jsx]
+    B --> C[App.jsx]
+    C --> D[React Router]
+    D --> E[Home Page]
+    D --> F[/privacy]
+    D --> G[/terms]
+
+    E --> H[Navbar]
+    E --> I[Hero]
+    E --> J[Story]
+    E --> K[Products]
+    E --> L[Marquee]
+    E --> M[WhyUs]
+    E --> N[Stats]
+    E --> O[Contact]
+    E --> P[Footer]
+
+    I --> Q[FloatingLadoos]
+    I --> R[Cursor]
+
+    subgraph Animations
+        S[GSAP Core]
+        T[ScrollTrigger]
+        U[Framer Motion]
+        S --> T
+    end
+
+    subgraph Assets
+        V[logo.png]
+        W[varanasi-temple.jpeg]
+        X[coconut-ladoo.jpg]
+        Y[peanut-ladoo.png]
+    end
+
+    I & J & K --> Animations
+    J --> W
+    K --> X
+    K --> Y
+    H --> V
+
+    subgraph External
+        Z[WhatsApp API]
+        AA[Instagram]
+        BB[Google Fonts]
+    end
+
+    O --> Z
+    P --> AA
+    A --> BB
+```
+
+## 🧱 Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| React + Vite | Frontend framework & dev server |
+| GSAP + ScrollTrigger | Page load & scroll animations |
+| Framer Motion | Component entrance animations |
+| Tailwind CSS | Utility-first styling |
+| React Router DOM | Client-side routing |
+| Google Fonts | Cormorant Garamond + DM Sans |
+| Vercel | Hosting & deployment |
+
+## 📁 Project Structure
+shribites/
+├── public/
+│   └── favicon.png
+├── src/
+│   ├── assets/
+│   │   ├── logo.png
+│   │   ├── varanasi-temple.jpeg
+│   │   ├── coconut-ladoo.jpg
+│   │   └── peanut-ladoo.png
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Story.jsx
+│   │   ├── Products.jsx
+│   │   ├── Marquee.jsx
+│   │   ├── WhyUs.jsx
+│   │   ├── Stats.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   ├── FloatingLadoos.jsx
+│   │   └── Cursor.jsx
+│   ├── data/
+│   │   └── products.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── vite.config.js
+└── package.json
+
+© 2026 Shri Bites. Made with ❤️ in Varanasi, Kashi.
