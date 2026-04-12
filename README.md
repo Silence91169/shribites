@@ -2,10 +2,10 @@
 
 > *Kashi Ki Mithaas, Ab Har Ghar Mein*
 
-A highly animated, premium single-page website for Shri Bites —
-a handcrafted dry fruit ladoo brand rooted in Varanasi.
+A highly animated, premium single-page website for Shri Bites — a handcrafted dry fruit ladoo brand rooted in Varanasi.
 
 ## ✨ Features
+
 - Full-screen loader with radial gradient curtain wipe + logo
 - GSAP-powered hero animation
 - Floating golden ladoo orbs with mouse parallax
@@ -75,38 +75,22 @@ graph TD
 | Vercel | Hosting |
 
 ## 📁 Project Structure
-shribites/
-├── public/
-│   └── favicon.png
-├── src/
-│   ├── assets/
-│   │   ├── logo.png
-│   │   ├── varanasi-temple.jpeg
-│   │   ├── coconut-ladoo.jpg
-│   │   └── peanut-ladoo.png
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Story.jsx
-│   │   ├── Products.jsx
-│   │   ├── Marquee.jsx
-│   │   ├── WhyUs.jsx
-│   │   ├── Stats.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Footer.jsx
-│   │   ├── FloatingLadoos.jsx
-│   │   └── Cursor.jsx
-│   ├── pages/
-│   │   ├── Privacy.jsx
-│   │   └── Terms.jsx
-│   ├── data/
-│   │   └── products.js
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── vite.config.js
-└── package.json
+
+| Path | Description |
+|------|-------------|
+| src/components/Navbar.jsx | Fixed navbar with WhatsApp CTA |
+| src/components/Hero.jsx | Full viewport hero with loader |
+| src/components/Story.jsx | Varanasi story with temple bg |
+| src/components/Products.jsx | Product cards with real images |
+| src/components/Marquee.jsx | Infinite scrolling strip |
+| src/components/WhyUs.jsx | 2x2 feature grid |
+| src/components/Stats.jsx | Count-up stats section |
+| src/components/Contact.jsx | Contact + WhatsApp CTA |
+| src/components/Footer.jsx | Footer with legal links |
+| src/components/Cursor.jsx | Custom golden cursor |
+| src/pages/Privacy.jsx | Privacy policy page |
+| src/pages/Terms.jsx | Terms of service page |
+| src/assets/ | Logo, ladoo + temple images |
 
 ## ⚙️ Run Locally
 
