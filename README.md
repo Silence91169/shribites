@@ -25,9 +25,8 @@ graph TD
     B --> C[App.jsx]
     C --> D[React Router]
     D --> E[Home Page]
-    D --> F[/privacy]
-    D --> G[/terms]
-
+    D --> F[Privacy Page]
+    D --> G[Terms Page]
     E --> H[Navbar]
     E --> I[Hero]
     E --> J[Story]
@@ -37,36 +36,27 @@ graph TD
     E --> N[Stats]
     E --> O[Contact]
     E --> P[Footer]
-
     I --> Q[FloatingLadoos]
     I --> R[Cursor]
-
     subgraph Animations
-        S[GSAP Core]
-        T[ScrollTrigger]
+        S[GSAP Core] --> T[ScrollTrigger]
         U[Framer Motion]
-        S --> T
     end
-
     subgraph Assets
         V[logo.png]
         W[varanasi-temple.jpeg]
         X[coconut-ladoo.jpg]
         Y[peanut-ladoo.png]
     end
-
-    I & J & K --> Animations
     J --> W
     K --> X
     K --> Y
     H --> V
-
     subgraph External
-        Z[WhatsApp API]
+        Z[WhatsApp]
         AA[Instagram]
         BB[Google Fonts]
     end
-
     O --> Z
     P --> AA
     A --> BB
@@ -76,13 +66,13 @@ graph TD
 
 | Tool | Purpose |
 |------|---------|
-| React + Vite | Frontend framework & dev server |
-| GSAP + ScrollTrigger | Page load & scroll animations |
-| Framer Motion | Component entrance animations |
-| Tailwind CSS | Utility-first styling |
-| React Router DOM | Client-side routing |
-| Google Fonts | Cormorant Garamond + DM Sans |
-| Vercel | Hosting & deployment |
+| React + Vite | Frontend framework |
+| GSAP + ScrollTrigger | Animations |
+| Framer Motion | Component transitions |
+| Tailwind CSS | Styling |
+| React Router DOM | Routing |
+| Google Fonts | Typography |
+| Vercel | Hosting |
 
 ## 📁 Project Structure
 shribites/
@@ -106,6 +96,9 @@ shribites/
 │   │   ├── Footer.jsx
 │   │   ├── FloatingLadoos.jsx
 │   │   └── Cursor.jsx
+│   ├── pages/
+│   │   ├── Privacy.jsx
+│   │   └── Terms.jsx
 │   ├── data/
 │   │   └── products.js
 │   ├── App.jsx
@@ -114,5 +107,21 @@ shribites/
 ├── index.html
 ├── vite.config.js
 └── package.json
+
+## ⚙️ Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173
+
+## 🚀 Deploy
+
+```bash
+npm run build
+vercel --prod
+```
 
 © 2026 Shri Bites. Made with ❤️ in Varanasi, Kashi.
