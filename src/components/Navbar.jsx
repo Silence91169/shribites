@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import gsap from 'gsap'
 import logoImg from '../assets/logo.png'
 import { WHATSAPP_URL } from '../data/products'
 
