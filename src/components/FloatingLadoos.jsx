@@ -14,7 +14,7 @@ const ORBS = [
   { size: 70, x: '25%', y: '40%', opacity: 0.11, dur: 6.8 },
 ]
 
-export default function FloatingLadoos({ containerRef }) {
+export default function FloatingLadoos() {
   const orbRefs = useRef([])
 
   useEffect(() => {
@@ -33,9 +33,7 @@ export default function FloatingLadoos({ containerRef }) {
 
     const onMove = (e) => {
       const cx = window.innerWidth / 2
-      const cy = window.innerHeight / 2
       const dx = (e.clientX - cx) / cx
-      const dy = (e.clientY - cy) / cy
 
       orbRefs.current.forEach((orb, i) => {
         if (!orb) return
